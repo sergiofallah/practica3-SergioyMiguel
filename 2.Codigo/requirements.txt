@@ -1,0 +1,2 @@
+# Dependencias de Python
+# Añadir los paquetes utilizados en la práctica.

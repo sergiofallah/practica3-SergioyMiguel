@@ -1,5 +1,6 @@
 # 1. Datos
 
-Esta carpeta está destinada a almacenar los datos originales y procesados utilizados en la práctica 3.
+Aquí se almacenarán los datos de la práctica.
 
-Los datos originales se conservarán sin modificaciones. Los archivos derivados del proceso de limpieza y preparación se organizarán por separado.
+- `raw/gas/` y `raw/oil/`: archivos originales sin modificar.
+- `processed/gas/` y `processed/oil/`: datos limpios y preparados.
